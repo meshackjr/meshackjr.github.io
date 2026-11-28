@@ -2,7 +2,7 @@
 layout: page
 title: Tidy Privacy Policy
 description: Privacy Policy for the Tidy photo-organizing mobile application.
-permalink: /app/privacy-policy/
+permalink: /tidy/privacy-policy/
 nav-menu: true
 analytics: false
 hide_contact: true
@@ -42,7 +42,7 @@ This information remains on your device and is not transmitted to us. You can re
 
 ### Subscription and purchase information
 
-If you start a trial or purchase a subscription, the Apple App Store or Google Play processes the transaction under its own privacy policy. We do not receive your full payment-card details. The store may provide the App with limited purchase information—such as subscription status, product identifier, transaction identifier, eligibility, expiration, and renewal status—so that Tidy can unlock and restore paid features and provide support.
+If you start a trial or purchase a subscription, the Apple App Store or Google Play processes the transaction under its own privacy policy. We do not receive your full payment-card details. The store may provide the App with limited purchase information, including subscription status, product identifier, transaction identifier, eligibility, expiration, and renewal status. Tidy uses this information to unlock and restore paid features and provide support.
 
 ## Information we collect or share
 

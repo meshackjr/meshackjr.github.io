@@ -14,7 +14,7 @@ hide_contact: true
 **Effective date:** 28 November 2026  
 **Last updated:** 28 November 2026
 
-These Terms of Use (“Terms”) apply to your use of **Tidy** (the “App”), provided by **Meshack Victor** (“we,” “us,” or “our”). By downloading, purchasing, or using Tidy, you agree to these Terms and the [Tidy Privacy Policy]({{ '/app/privacy-policy/' | relative_url }}).
+These Terms of Use (“Terms”) apply to your use of **Tidy** (the “App”), provided by **Meshack Victor** (“we,” “us,” or “our”). By downloading, purchasing, or using Tidy, you agree to these Terms and the [Tidy Privacy Policy]({{ '/tidy/privacy-policy/' | relative_url }}).
 
 ## What Tidy does
 
