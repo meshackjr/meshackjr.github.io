@@ -63,8 +63,7 @@ Store transaction records are retained by Apple or Google according to their leg
 Depending on where you live, you may have privacy rights such as access, correction, deletion, restriction, objection, or portability. For information held locally by Tidy, you can exercise control through the App and your device settings. You may:
 
 - change or revoke photo-library permission in device settings;
-- clear Tidy’s local app data or uninstall the App; and
-- contact us with a privacy question or request.
+- clear Tidy’s local app data or uninstall the App.
 
 We may need enough information to understand and respond to your request, but Tidy does not maintain user accounts or a server-side database of your library or review history.
 
@@ -74,7 +73,7 @@ Keeping processing on-device reduces exposure, but no device or storage method i
 
 ## Children’s privacy
 
-Tidy is not directed to children under 13, or the minimum age required by local law, and we do not knowingly collect children’s personal information. A parent or guardian who believes a child has provided information to us may contact us.
+Tidy is not directed to children under 13, or the minimum age required by local law, and we do not knowingly collect children’s personal information.
 
 ## International users
 
@@ -84,17 +83,9 @@ We are based in Tanzania. The App’s core photo-review processing occurs locall
 
 We may update this policy when Tidy’s features, data practices, or legal obligations change. We will post the revised policy at this URL and update the “Last updated” date. If a change materially affects how the App handles personal information, we will provide additional notice or request consent where required.
 
-## Contact us
-
-For privacy questions or requests, contact:
-
-**Meshack Victor**  
-Dar es Salaam, Tanzania  
-[meshackf1@gmail.com](mailto:meshackf1@gmail.com)
-
 ## Subscription terms
 
-Tidy’s 30-day free trial and US$1 monthly subscription are governed by the separate [Tidy Terms of Use]({{ '/app/terms/' | relative_url }}). The price displayed by your app store at checkout controls if it differs because of currency conversion, taxes, or regional pricing.
+Tidy’s 30-day free trial and monthly subscription are governed by the [Tidy Terms of Use]({{ '/app/terms/' | relative_url }}). Your app store displays the subscription price at checkout.
 
   </div>
 </section>

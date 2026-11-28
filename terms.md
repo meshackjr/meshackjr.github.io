@@ -30,7 +30,7 @@ When you confirm the trial through your app store, your subscription begins imme
 
 - **Plan:** Tidy monthly subscription
 - **Billing period:** one month
-- **Standard price:** **US$1 per month**, or the localized price displayed by your app store
+- **Price:** the monthly price displayed by your app store at checkout
 - **Renewal:** the subscription automatically renews each month unless canceled before the renewal date
 
 Taxes, exchange rates, and regional pricing may affect the amount shown by the store. The localized price and terms presented on the final purchase screen control.
