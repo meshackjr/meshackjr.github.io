@@ -13,6 +13,8 @@
 		> .inner {
 			@include vendor('display', 'flex');
 			padding: 0 !important;
+			max-width: none;
+			width: calc(100% - 6em);
 
 			> :nth-child(2n - 1) {
 				@include padding(4em, 0, (0, 3em, 0, 0));

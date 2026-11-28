@@ -3,7 +3,7 @@ layout: page
 title: Tidy Privacy Policy
 description: Privacy Policy for the Tidy photo-organizing mobile application.
 permalink: /tidy/privacy-policy/
-nav-menu: true
+nav-menu: false
 analytics: false
 hide_contact: true
 ---

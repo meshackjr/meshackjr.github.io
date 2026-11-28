@@ -3,7 +3,7 @@ layout: page
 title: Tidy Terms of Use
 description: Terms of Use and subscription terms for the Tidy mobile application.
 permalink: /app/terms/
-nav-menu: true
+nav-menu: false
 analytics: false
 hide_contact: true
 ---
